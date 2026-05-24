@@ -17,8 +17,8 @@ const contactChannels = [
   },
   {
     label: "Phone",
-    value: "+880 1871-660165",
-    href: "tel:+8801871660165",
+    value: "+880 1882-043240",
+    href: "tel:+8801882043240",
     accent: "group-hover:bg-purple-600/20 group-hover:text-purple-300",
     icon: (
       <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
