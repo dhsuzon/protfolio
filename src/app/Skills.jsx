@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { skillsData } from "@/data/skillData";
 
 const Skills = () => {
@@ -35,11 +34,9 @@ const Skills = () => {
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <div className="shrink-0 w-10 h-10 flex items-center justify-center bg-black/40 rounded-xl p-2 group-hover:bg-blue-600/10 transition-colors">
-                      <Image
+                      <img
                         src={skill.logo}
                         alt={skill.name}
-                        width={30}
-                        height={30}
                         className="w-full h-full object-contain"
                       />
                     </div>

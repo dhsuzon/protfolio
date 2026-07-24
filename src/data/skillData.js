@@ -38,7 +38,7 @@ export const skillsData = [
         name: "CSS3",
         level: "Advanced",
         link: "https://developer.mozilla.org/en-US/docs/Web/CSS",
-        logo: "https://cdn.simpleicons.org/css/1572B6",
+        logo: "https://cdn.simpleicons.org/css3/1572B6",
       },
     ],
   },
