@@ -1,7 +1,8 @@
 import Hero from "./Hero";
+import AboutMe from "./About";
 import Skills from "./Skills";
+import EducationCard from "./Education";
 import Projects from "./Projects";
-import Navbar from "./Navbar";
 
 const contactChannels = [
   {
@@ -42,26 +43,27 @@ const contactChannels = [
 export default function Home() {
   return (
     <>
-      <Navbar />
       <main className="min-h-screen bg-slate-950 text-white selection:bg-blue-500/30">
         <div className="max-w-[100vw] overflow-x-hidden">
           <Hero />
+          <AboutMe />
           <Skills />
+          <EducationCard />
           <Projects />
 
           <section
             id="contact"
-            className="py-20 sm:py-24 px-4 sm:px-6 border-t border-gray-900 bg-black/40 scroll-mt-24"
+            className="py-16 sm:py-24 px-4 sm:px-6 lg:px-20 border-t border-gray-900 bg-black/40 scroll-mt-24"
           >
-            <div className="max-w-7xl mx-auto text-center">
+            <div className="max-w-7xl mx-auto text-center mb-12 sm:mb-14">
               <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold mb-4 tracking-tighter">
-                Ready to Build Something?
+                Contact
               </h2>
-              <p className="text-gray-500 uppercase tracking-widest text-xs sm:text-sm mb-12 sm:mb-14">
-                Direct Channels · Always Open
+              <p className="text-gray-500 uppercase tracking-widest text-xs sm:text-sm">
+                Direct Channels
               </p>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto mb-16">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 max-w-4xl mx-auto mb-16">
                 {contactChannels.map((c) => (
                   <a
                     key={c.label}
@@ -74,7 +76,7 @@ export default function Home() {
                       {c.icon}
                     </span>
                     <div>
-                      <p className="text-xs uppercase tracking-widest text-gray-500 mb-1">
+                      <p className="text-xs sm:text-sm uppercase tracking-widest text-gray-500 mb-1">
                         {c.label}
                       </p>
                       <p className="font-medium text-sm sm:text-base text-gray-100 wrap-break-word">{c.value}</p>
@@ -86,8 +88,8 @@ export default function Home() {
           </section>
 
           <footer className="border-t border-gray-900 py-8 px-6 text-center">
-            <p className="text-gray-600 text-sm">
-              © 2026 Suzon. Built with Next.js & Tailwind CSS. All Rights Reserved.
+            <p className="text-gray-500 text-sm">
+              © 2026 Dider Hussaun Suzon. Built with Next.js & Tailwind CSS. All Rights Reserved.
             </p>
           </footer>
         </div>

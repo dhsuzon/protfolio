@@ -41,7 +41,7 @@ const Navbar = () => {
         <div className="flex items-center gap-2 sm:gap-3">
           <a
             href="mailto:diderhossainsuzon@gmail.com"
-            className="hidden sm:inline-flex items-center px-3 sm:px-4 py-2 rounded-lg border border-gray-700 hover:bg-white hover:text-black text-xs sm:text-sm font-medium transition-colors"
+            className="hidden sm:inline-flex items-center px-3 sm:px-4 py-2 rounded-lg border border-gray-700 bg-white text-black text-xs sm:text-sm font-medium"
           >
             Hire Me
           </a>

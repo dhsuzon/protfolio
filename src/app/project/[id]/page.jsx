@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import Navbar from '../../Navbar';
-import projectsData from '../../projectsData';
+import projectsData from "../../../data/projectsData";
 
 export function generateStaticParams() {
   return Object.keys(projectsData).map((id) => ({ id }));
@@ -15,7 +14,6 @@ export default async function ProjectDetails({ params }) {
 
   return (
     <>
-      <Navbar />
       <main className="min-h-screen bg-slate-950 text-white py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8 max-w-[100vw] overflow-x-hidden">
         <div className="max-w-5xl mx-auto">
           <Link
@@ -26,7 +24,7 @@ export default async function ProjectDetails({ params }) {
           </Link>
 
           <header className="mb-10">
-            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold mb-6 tracking-tighter bg-clip-text text-transparent bg-linear-to-b from-white to-gray-500">
+            <h1 className="text-3xl sm:text-5xl lg:text-7xl font-bold mb-6 tracking-tighter bg-clip-text text-transparent bg-linear-to-b from-white to-gray-500 leading-tight">
               {project.title}
             </h1>
             <p className="text-lg sm:text-xl text-gray-400 leading-relaxed font-light max-w-3xl">
@@ -87,7 +85,7 @@ export default async function ProjectDetails({ params }) {
               href={project.live}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-colors"
+              className="flex-1 inline-flex items-center justify-center px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-colors"
             >
               Live Preview ↗
             </a>
@@ -95,7 +93,7 @@ export default async function ProjectDetails({ params }) {
               href={project.repo}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-700 hover:bg-white/5 text-white font-semibold transition-colors"
+              className="flex-1 inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-700 hover:bg-white/5 text-white font-semibold text-sm transition-colors"
             >
               GitHub Repository ↗
             </a>
